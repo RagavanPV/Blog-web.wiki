@@ -25,4 +25,4 @@ Version #4:
 Taskno 	Task  
 1 	User can post a comment on a article**************Completed**************  
 2 	All the comments related to an article should be displayed**********Completed**********  
-3 	Mail should be notified to an AUTHOR, if anyone posts a comment  
+3 	Mail should be notified to an AUTHOR, if anyone posts a comment********Completed***********
